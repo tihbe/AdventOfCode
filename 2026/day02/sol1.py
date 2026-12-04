@@ -1,4 +1,3 @@
-
 with open("input.txt") as f:
     data = f.read().strip()
 
@@ -8,11 +7,10 @@ cntr = 0
 
 for c in data:
     idx = pattern.index(c)
-    delta = idx-ptr
+    delta = idx - ptr
     if delta <= 0:
         cntr += len(pattern)
     cntr += delta
     ptr = idx
 
 print(cntr)
-

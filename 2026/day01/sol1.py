@@ -6,4 +6,3 @@ with open("input.txt") as f:
 
 counts = Counter(int(i.rstrip()) for i in d)
 print(prod(e for e, _ in counts.most_common(3)))
-

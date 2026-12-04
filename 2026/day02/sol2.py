@@ -12,9 +12,7 @@ for c in pattern:
     if counts[c] == 0:
         skip += 1
     else:
-        cntr += 6*counts[c]-skip
+        cntr += 6 * counts[c] - skip
         skip = 1
 
 print(cntr)
-
-
